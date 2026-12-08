@@ -1,5 +1,5 @@
 # testgit
-# Testing from CV computer to GITHUB
+# Testing from local computer to GITHUB
 # Included read me and composer default file and given MIT as the license
 
 # GIT Instructions Used:
